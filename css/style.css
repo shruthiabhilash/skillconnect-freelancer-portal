@@ -357,3 +357,29 @@ form button {
         width: 100%;
     }
 }
+/* Customer Dashboard Button Styling */
+#serviceList button,
+#customerBookings button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 22px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#serviceList button:hover {
+    background-color: #1d4ed8;
+}
+
+#customerBookings button:hover {
+    background-color: #dc2626;
+}
+
+#serviceList button:focus-visible,
+#customerBookings button:focus-visible {
+    outline: 3px solid #93c5fd;
+    outline-offset: 3px;
+}
