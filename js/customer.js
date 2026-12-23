@@ -3,14 +3,14 @@
 document.addEventListener("DOMContentLoaded", function () {
 
     const currentUser = JSON.parse(
-        localStorage.getItem("skillConnectCurrentUser")
+        localStorage.getItem("skillconnectCurrentUser")
     );
 
     const serviceList = document.getElementById("serviceList");
     const searchService = document.getElementById("searchService");
 
     let services = JSON.parse(
-        localStorage.getItem("skillConnectServices")
+       localStorage.getItem("skillconnectServices")
     ) || [];
 
     if (!currentUser || currentUser.role !== "customer") {
