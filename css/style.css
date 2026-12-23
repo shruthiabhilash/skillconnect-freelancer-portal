@@ -238,3 +238,34 @@ form button {
     padding: 10px 20px;
 }
 
+
+/* Separate Freelancer Dashboard Sections */
+
+.dashboard-section {
+    display: block;
+    clear: both;
+    width: 100%;
+    margin: 45px auto;
+    padding: 20px 0;
+    text-align: center;
+}
+
+.dashboard-section h3 {
+    margin-bottom: 25px;
+}
+
+#servicesSection .btn {
+    display: inline-block;
+    position: static;
+    margin: 25px auto 20px;
+}
+
+#bookingsSection {
+    clear: both;
+    margin-top: 50px;
+    padding-top: 30px;
+}
+
+#bookingsSection h3 {
+    margin-bottom: 30px;
+}
