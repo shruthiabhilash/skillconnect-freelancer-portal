@@ -197,3 +197,44 @@ form button {
     margin-bottom: 15px;
 }
 
+/* Fix Freelancer Dashboard Spacing */
+
+.hero > div {
+    display: block;
+    width: 100%;
+    margin-top: 35px;
+    margin-bottom: 35px;
+    text-align: center;
+}
+
+.hero > div h3 {
+    margin-bottom: 20px;
+}
+
+#myServices {
+    margin-bottom: 25px;
+}
+
+#myServices .btn {
+    display: inline-block;
+    margin: 20px 0 35px;
+}
+
+#freelancerBookings {
+    margin-top: 20px;
+    padding-top: 10px;
+}
+
+#freelancerBookings > div {
+    margin: 20px auto;
+    padding: 20px;
+    max-width: 600px;
+    background: white;
+    border-radius: 10px;
+}
+
+#freelancerBookings button {
+    margin: 12px 8px;
+    padding: 10px 20px;
+}
+
