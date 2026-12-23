@@ -1,5 +1,4 @@
 
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -21,11 +20,19 @@
 
     <main>
         <section class="hero">
-            <h2>Welcome, Customer!</h2>
-            <p>Discover talented freelancers and find the right services for your needs.</p>
 
-            <div>
+            <h2>Welcome, Customer!</h2>
+
+            <p>
+                Discover talented freelancers and find the right
+                services for your needs.
+            </p>
+
+            <!-- Explore Services Section -->
+            <div id="servicesSection" class="dashboard-section">
+
                 <h3>Explore Services</h3>
+
                 <p>Browse services offered by our talented freelancers.</p>
 
                 <input type="text" id="searchService"
@@ -34,18 +41,20 @@
                 <div id="serviceList">
                     <p>No services available yet.</p>
                 </div>
-                
-<div id="customerBookingsSection" class="dashboard-section">
-
-    <h3>My Bookings</h3>
-
-    <div id="customerBookings">
-        <p>You haven't booked any services yet.</p>
-    </div>
-
-</div>
 
             </div>
+
+            <!-- Customer Booking History -->
+            <div id="customerBookingsSection" class="dashboard-section">
+
+                <h3>My Bookings</h3>
+
+                <div id="customerBookings">
+                    <p>You haven't booked any services yet.</p>
+                </div>
+
+            </div>
+
         </section>
     </main>
 
@@ -54,6 +63,8 @@
     </footer>
 
     <script src="../js/customer.js"></script>
+    <script src="../js/customer-bookings.js"></script>
+
 </body>
 </html>
 
