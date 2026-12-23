@@ -269,3 +269,91 @@ form button {
 #bookingsSection h3 {
     margin-bottom: 30px;
 }
+
+/* Customer Dashboard Layout */
+
+#servicesSection,
+#customerBookingsSection {
+    display: block;
+    width: 100%;
+    clear: both;
+    margin: 40px auto;
+    padding: 25px 15px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+#servicesSection h3,
+#customerBookingsSection h3 {
+    margin-bottom: 20px;
+}
+
+#searchService {
+    display: block;
+    width: 80%;
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 12px;
+    box-sizing: border-box;
+}
+
+#serviceList,
+#customerBookings {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    margin: 25px auto;
+}
+
+#serviceList > div,
+#customerBookings > div {
+    display: block;
+    width: 90%;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 22px;
+    box-sizing: border-box;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    text-align: left;
+}
+
+#serviceList h3,
+#customerBookings h3 {
+    margin-bottom: 15px;
+}
+
+#serviceList p,
+#customerBookings p {
+    margin: 12px 0;
+    line-height: 1.6;
+}
+
+#serviceList button,
+#customerBookings button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 11px 20px;
+    cursor: pointer;
+}
+
+#customerBookingsSection {
+    margin-top: 55px;
+    border-top: 1px solid #ddd;
+    padding-top: 35px;
+}
+
+@media (max-width: 600px) {
+    #serviceList > div,
+    #customerBookings > div {
+        width: 100%;
+        padding: 16px;
+    }
+
+    #searchService {
+        width: 100%;
+    }
+}
